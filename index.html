@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Umesh Fresh Mart supplies fresh vegetables, exotic vegetables and fruits across Delhi NCR. Wholesale, retail and bulk supply from Ghazipur Sabzi Mandi, New Delhi.">
+<meta name="theme-color" content="#174b35">
+<title>Umesh Fresh Mart | Fresh Vegetables, Exotic Vegetables & Fruits</title>
+<style>
+:root{--green:#174b35;--green2:#246b49;--lime:#d8efb1;--cream:#fbfaf5;--ink:#1d2b22;--muted:#68766d;--line:#e5e9e2;--orange:#ef9b38}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+.topbar{background:#103b29;color:#eaf4e9;font-size:13px;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green);font-size:20px}.brandmark{width:42px;height:42px;border-radius:14px;background:var(--lime);display:grid;place-items:center;font-size:23px}.navlinks{display:flex;align-items:center;gap:23px;font-size:14px;font-weight:700}.navlinks a:hover{color:var(--green2)}.navright{display:flex;gap:10px;align-items:center}.lang{border:1px solid var(--line);background:white;padding:9px 12px;border-radius:10px;font-weight:700;cursor:pointer;color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#fff;border:0;border-radius:12px;padding:13px 19px;font-weight:700;cursor:pointer}.btn:hover{background:var(--green2)}.btn.light{background:#fff;color:var(--green);border:1px solid #dce7dc}.btn.orange{background:var(--orange);color:#2d2417}
+.hero{background:linear-gradient(110deg,rgba(12,50,33,.96),rgba(24,81,52,.86)),url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:78px 0 72px}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:45px;align-items:center}.eyebrow{display:inline-block;background:rgba(216,239,177,.16);border:1px solid rgba(216,239,177,.35);color:#e6f5d1;padding:7px 12px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.08;margin:18px 0}.hero p{font-size:18px;color:#e4eee5;max-width:610px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero .btn.light{background:#f7fbf3}.hero-photo{border:8px solid rgba(255,255,255,.13);border-radius:26px;overflow:hidden;box-shadow:0 25px 60px #08281966}.hero-photo img{width:100%;height:340px;object-fit:cover;display:block}.hero-note{font-size:13px;color:#e1eee3;margin-top:12px}
+.trust{background:#fff;border-bottom:1px solid var(--line)}.trustgrid{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;gap:15px}.trustitem{display:flex;gap:10px;align-items:center;font-weight:700;font-size:14px}.trustitem span{font-size:22px}
+section{padding:70px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 34px}.kicker{color:var(--green2);font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.section-head h2{font-size:clamp(28px,3.5vw,40px);line-height:1.15;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #193e2010}.card img{width:100%;height:205px;object-fit:cover;display:block}.cardbody{padding:19px}.card h3{margin:0 0 6px;font-size:20px}.card p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-block;margin-top:13px;background:#edf5e8;color:var(--green);font-size:12px;font-weight:800;padding:6px 10px;border-radius:30px}
+.products{background:#f1f5ed}.productgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{background:#fff;border-radius:15px;overflow:hidden;border:1px solid var(--line)}.product img{width:100%;height:150px;object-fit:cover}.product div{padding:13px}.product strong{display:block}.product small{color:var(--muted)}
+.business{background:#fff}.businessgrid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.businessgrid img{width:100%;height:370px;object-fit:cover;border-radius:22px}.checklist{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:22px 0}.check{background:#f3f7ef;border-radius:12px;padding:13px;font-weight:700;font-size:14px}.check b{color:var(--green);margin-right:7px}
+.contact{background:#153f2d;color:white}.contact .section-head p{color:#dce9de}.contactgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px}.contactbox{background:#20543c;padding:25px;border-radius:18px}.contactbox h3{margin-top:0}.contactline{padding:13px 0;border-bottom:1px solid #ffffff24}.contactline:last-child{border:0}.contactline small{display:block;color:#c8dfce}.formbox{background:white;color:var(--ink);padding:25px;border-radius:18px}.formbox h3{margin-top:0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:13px;font-weight:700}.field input,.field select,.field textarea{width:100%;border:1px solid #dce4dc;border-radius:10px;padding:12px;font:inherit;background:#fff}.field textarea{min-height:100px;resize:vertical}.formbox .btn{width:100%;margin-top:15px}
+footer{background:#0d2f21;color:#d9e7dc;padding:25px 0;font-size:13px}.footerrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.floatwa{position:fixed;right:20px;bottom:20px;background:#20b85a;color:white;padding:14px 18px;border-radius:50px;font-weight:800;box-shadow:0 8px 24px #0003;z-index:20}
+@media(max-width:850px){.navlinks{display:none}.hero-grid,.businessgrid,.contactgrid{grid-template-columns:1fr}.hero{padding:55px 0}.hero-photo img{height:260px}.trustgrid{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}.productgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.topbar .wrap{justify-content:center;text-align:center}.brand{font-size:17px}.nav{padding:11px 0}.navright .btn{padding:10px 12px;font-size:12px}.hero h1{font-size:39px}.hero p{font-size:16px}.trustgrid{grid-template-columns:1fr 1fr}.trustitem{font-size:12px}.cards{grid-template-columns:1fr}.productgrid{grid-template-columns:1fr 1fr}.product img{height:120px}section{padding:52px 0}.checklist{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-photo img{height:220px}}
+
+.order-tools{display:grid;grid-template-columns:1fr 260px;gap:14px;max-width:760px;margin:0 auto 22px}.order-tools .field{background:#fff;padding:12px 14px;border:1px solid var(--line);border-radius:13px}.order-tools .field input,.order-tools .field select{padding:8px 0;border:0;outline:0}.catalog-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.catalog-item{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px}.catalog-item strong{display:block;font-size:15px}.catalog-item small{color:var(--muted);font-size:12px}.catalog-item label{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:5px}.catalog-item input{width:68px;border:1px solid #dce4dc;border-radius:8px;padding:8px;font:inherit}.catalog-item>span{font-size:12px;color:var(--muted);min-width:36px}.order-summary{display:flex;align-items:center;justify-content:space-between;gap:15px;background:#e8f1e2;border-radius:15px;padding:17px 20px;margin-top:18px}.order-summary small{display:block;color:var(--muted);margin-top:3px}@media(max-width:650px){.catalog-grid{grid-template-columns:1fr}.order-tools{grid-template-columns:1fr}.order-summary{align-items:stretch;flex-direction:column}.catalog-item{gap:7px}.catalog-item input{width:60px}}
+
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span data-en="Fresh supply across Delhi NCR" data-hi="दिल्ली NCR में ताज़ी सप्लाई">Fresh supply across Delhi NCR</span><span>📍 Ghazipur Sabzi Mandi, New Delhi</span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brandmark">🥬</span><span>UMESH FRESH MART<small style="display:block;font-size:10px;letter-spacing:1.5px;color:#718176">FRESHNESS YOU CAN TRUST</small></span></a>
+<nav class="navlinks"><a href="#home" data-en="Home" data-hi="होम">Home</a><a href="#categories" data-en="Categories" data-hi="कैटेगरी">Categories</a><a href="#order" data-en="Order" data-hi="ऑर्डर">Order</a><a href="#supply" data-en="Who We Serve" data-hi="हमारी सप्लाई">Who We Serve</a><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></nav>
+<div class="navright"><button class="lang" id="langBtn" type="button">हिंदी</button><a class="btn" href="https://wa.me/918084638525?text=Hello%20Umesh%20Fresh%20Mart%2C%20I%20want%20to%20enquire%20about%20fresh%20vegetables%20and%20fruits." target="_blank" rel="noopener">WhatsApp ↗</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<span class="eyebrow" data-en="Your trusted fresh produce supplier" data-hi="आपका भरोसेमंद ताज़ा सब्ज़ी और फल सप्लायर">Your trusted fresh produce supplier</span>
+<h1 data-en="Fresh Vegetables & Fruits, Delivered with Care." data-hi="ताज़ी सब्ज़ियाँ और फल, भरोसे के साथ।">Fresh Vegetables & Fruits, Delivered with Care.</h1>
+<p data-en="Your one-stop source for fresh vegetables, exotic produce and fruits. Wholesale, retail and bulk supply for businesses across Delhi NCR." data-hi="ताज़ी सब्ज़ियों, एक्सॉटिक सब्ज़ियों और फलों के लिए आपका भरोसेमंद सप्लायर। दिल्ली NCR में होलसेल, रिटेल और बल्क सप्लाई।">Your one-stop source for fresh vegetables, exotic produce and fruits. Wholesale, retail and bulk supply for businesses across Delhi NCR.</p>
+<div class="hero-actions"><a class="btn orange" href="https://wa.me/918084638525?text=Hello%2C%20please%20share%20today%27s%20vegetable%20and%20fruit%20rates." target="_blank" rel="noopener" data-en="Get Today's Rates" data-hi="आज के रेट पूछें">Get Today's Rates</a><a class="btn light" href="#contact" data-en="Send an Enquiry" data-hi="पूछताछ भेजें">Send an Enquiry</a></div>
+<div class="hero-note" data-en="Owner: Umesh Yadav • Ghazipur Sabzi Mandi, New Delhi" data-hi="मालिक: उमेश यादव • गाज़ीपुर सब्ज़ी मंडी, नई दिल्ली">Owner: Umesh Yadav • Ghazipur Sabzi Mandi, New Delhi</div>
+</div><div><div class="hero-photo"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=85" alt="Fresh vegetables at a produce market"></div><div class="hero-note" data-en="Fresh produce • Reliable supply • Direct contact" data-hi="ताज़ा माल • भरोसेमंद सप्लाई • सीधा संपर्क">Fresh produce • Reliable supply • Direct contact</div></div></div></section>
+<div class="trust"><div class="wrap trustgrid"><div class="trustitem"><span>🥦</span><span data-en="Fresh Produce" data-hi="ताज़ा सामान">Fresh Produce</span></div><div class="trustitem"><span>📦</span><span data-en="Wholesale & Bulk" data-hi="होलसेल और बल्क">Wholesale & Bulk</span></div><div class="trustitem"><span>🤝</span><span data-en="Business Supply" data-hi="बिज़नेस सप्लाई">Business Supply</span></div><div class="trustitem"><span>📍</span><span data-en="Delhi NCR" data-hi="दिल्ली NCR">Delhi NCR</span></div></div></div>
+<section id="categories"><div class="wrap"><div class="section-head"><div class="kicker" data-en="What we supply" data-hi="हमारे उत्पाद">What we supply</div><h2 data-en="Fresh choices for every requirement" data-hi="हर ज़रूरत के लिए ताज़ा सामान">Fresh choices for every requirement</h2><p data-en="Explore our main product categories. Contact us for availability, quantities and current market rates." data-hi="हमारी मुख्य कैटेगरी देखें। उपलब्धता, मात्रा और आज के मंडी रेट के लिए संपर्क करें।">Explore our main product categories. Contact us for availability, quantities and current market rates.</p></div>
+<div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=900&q=80" alt="Fresh vegetables"><div class="cardbody"><h3 data-en="Fresh Vegetables" data-hi="ताज़ी सब्ज़ियाँ">Fresh Vegetables</h3><p data-en="Daily-use seasonal vegetables and everyday kitchen essentials." data-hi="रोज़मर्रा की और सीज़नल सब्ज़ियाँ।">Daily-use seasonal vegetables and everyday kitchen essentials.</p><span class="tag">POTATO • ONION • TOMATO & MORE</span></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=900&q=80" alt="Exotic vegetables"><div class="cardbody"><h3 data-en="Exotic Vegetables" data-hi="एक्सॉटिक सब्ज़ियाँ">Exotic Vegetables</h3><p data-en="Specialty vegetables for restaurants, hotels and premium kitchens." data-hi="रेस्टोरेंट, होटल और प्रीमियम किचन के लिए खास सब्ज़ियाँ।">Specialty vegetables for restaurants, hotels and premium kitchens.</p><span class="tag">BROCCOLI • ZUCCHINI • LETTUCE</span></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=900&q=80" alt="Fresh fruits"><div class="cardbody"><h3 data-en="Fresh Fruits" data-hi="ताज़े फल">Fresh Fruits</h3><p data-en="Seasonal and popular fruits for shops, homes and businesses." data-hi="दुकानों, घरों और बिज़नेस के लिए सीज़नल और लोकप्रिय फल।">Seasonal and popular fruits for shops, homes and businesses.</p><span class="tag">APPLE • GRAPES • CITRUS & MORE</span></div></article>
+</div></div></section>
+<section class="products"><div class="wrap"><div class="section-head"><div class="kicker" data-en="Product range" data-hi="प्रोडक्ट रेंज">Product range</div><h2 data-en="A wide range of fresh produce" data-hi="ताज़े उत्पादों की विस्तृत रेंज">A wide range of fresh produce</h2><p data-en="A sample list to help customers understand what they can enquire about. Actual availability changes by season and market." data-hi="यह ग्राहकों की जानकारी के लिए उदाहरण सूची है। असली उपलब्धता मौसम और मंडी के अनुसार बदल सकती है।">A sample list to help customers understand what they can enquire about. Actual availability changes by season and market.</p></div>
+<div class="productgrid">
+<div class="product"><img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=500&q=80" alt="Broccoli"><div><strong>Broccoli / ब्रोकली</strong><small>Exotic Vegetable</small></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?auto=format&fit=crop&w=500&q=80" alt="Capsicum"><div><strong>Capsicum / शिमला मिर्च</strong><small>Fresh Vegetable</small></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=500&q=80" alt="Oranges"><div><strong>Orange / संतरा</strong><small>Fresh Fruit</small></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?auto=format&fit=crop&w=500&q=80" alt="Grapes"><div><strong>Grapes / अंगूर</strong><small>Fresh Fruit</small></div></div>
+</div><div style="text-align:center;margin-top:25px"><a class="btn" href="https://wa.me/918084638525?text=Please%20share%20your%20available%20product%20list%20and%20today%27s%20rates." target="_blank" rel="noopener" data-en="Ask for Full Product List" data-hi="पूरी प्रोडक्ट लिस्ट पूछें">Ask for Full Product List</a></div></div></section>
+
+<section id="order" class="products">
+<div class="wrap">
+ <div class="section-head">
+  <div class="kicker" data-en="Quick order" data-hi="जल्दी ऑर्डर करें">Quick order</div>
+  <h2 data-en="Choose products & quantities" data-hi="सामान और मात्रा चुनें">Choose products & quantities</h2>
+  <p data-en="Select what you need and send your list to us on WhatsApp. Today's prices are confirmed directly with you before the order is final." data-hi="अपनी ज़रूरत का सामान चुनकर WhatsApp पर भेजें। आज के रेट ऑर्डर पक्का होने से पहले आपसे सीधे कन्फर्म किए जाएंगे।">Select what you need and send your list to us on WhatsApp. Today's prices are confirmed directly with you before the order is final.</p>
+ </div>
+ <div class="order-tools">
+  <label class="field"><span data-en="Search products" data-hi="सामान खोजें">Search products</span><input id="productSearch" type="search" placeholder="Search / खोजें"></label>
+  <label class="field"><span data-en="Category" data-hi="कैटेगरी">Category</span><select id="productCategory"><option value="all">All / सभी</option><option value="vegetable">Vegetables / सब्ज़ियाँ</option><option value="exotic">Exotic / एक्सॉटिक</option><option value="fruit">Fruits / फल</option></select></label>
+ </div>
+ <div id="catalogGrid" class="catalog-grid">
+  <article class="catalog-item" data-category="vegetable" data-name="Potato आलू"><div><strong>Potato / आलू</strong><small>Fresh vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Potato / आलू" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="vegetable" data-name="Onion प्याज़"><div><strong>Onion / प्याज़</strong><small>Fresh vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Onion / प्याज़" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="vegetable" data-name="Tomato टमाटर"><div><strong>Tomato / टमाटर</strong><small>Fresh vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Tomato / टमाटर" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="vegetable" data-name="Cauliflower फूलगोभी"><div><strong>Cauliflower / फूलगोभी</strong><small>Fresh vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Cauliflower / फूलगोभी" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="vegetable" data-name="Capsicum शिमला मिर्च"><div><strong>Capsicum / शिमला मिर्च</strong><small>Fresh vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Capsicum / शिमला मिर्च" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="vegetable" data-name="Carrot गाजर"><div><strong>Carrot / गाजर</strong><small>Fresh vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Carrot / गाजर" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="exotic" data-name="Broccoli ब्रोकली"><div><strong>Broccoli / ब्रोकली</strong><small>Exotic vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Broccoli / ब्रोकली" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="exotic" data-name="Zucchini जुकीनी"><div><strong>Zucchini / जुकीनी</strong><small>Exotic vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Zucchini / जुकीनी" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="exotic" data-name="Lettuce लेट्यूस"><div><strong>Lettuce / लेट्यूस</strong><small>Exotic vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Lettuce / लेट्यूस" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="exotic" data-name="Asparagus एस्पैरागस"><div><strong>Asparagus / एस्पैरागस</strong><small>Exotic vegetable</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Asparagus / एस्पैरागस" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="fruit" data-name="Apple सेब"><div><strong>Apple / सेब</strong><small>Fresh fruit</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Apple / सेब" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="fruit" data-name="Banana केला"><div><strong>Banana / केला</strong><small>Fresh fruit</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Banana / केला" data-unit="dozen"></label><span>dozen</span></article>
+  <article class="catalog-item" data-category="fruit" data-name="Grapes अंगूर"><div><strong>Grapes / अंगूर</strong><small>Fresh fruit</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Grapes / अंगूर" data-unit="kg"></label><span>kg</span></article>
+  <article class="catalog-item" data-category="fruit" data-name="Orange संतरा"><div><strong>Orange / संतरा</strong><small>Fresh fruit</small></div><label>Qty <input type="number" min="0" step="1" value="0" data-product="Orange / संतरा" data-unit="kg"></label><span>kg</span></article>
+ </div>
+ <div class="order-summary"><div><strong id="selectedCount">0 products selected</strong><small data-en="Rates will be shared on WhatsApp based on today's market price." data-hi="आज के मंडी भाव के अनुसार रेट WhatsApp पर बताए जाएंगे।">Rates will be shared on WhatsApp based on today's market price.</small></div><button class="btn" id="sendProductOrder" type="button" data-en="Send selected items on WhatsApp" data-hi="चुना हुआ सामान WhatsApp पर भेजें">Send selected items on WhatsApp</button></div>
+</div>
+</section>
+
+<section class="business" id="supply"><div class="wrap businessgrid"><img src="https://images.unsplash.com/photo-1579113800032-c38bd7635818?auto=format&fit=crop&w=1100&q=85" alt="Fresh produce wholesale market"><div><div class="kicker" data-en="Who we serve" data-hi="हम किन्हें सप्लाई करते हैं">Who we serve</div><h2 data-en="Supply for shops, kitchens & businesses" data-hi="दुकानों, किचन और बिज़नेस के लिए सप्लाई">Supply for shops, kitchens & businesses</h2><p style="color:var(--muted)" data-en="Whether you need a small retail quantity or regular bulk supply, get in touch with Umesh Fresh Mart to discuss your requirement." data-hi="आपको कम रिटेल मात्रा चाहिए या नियमित बल्क सप्लाई, अपनी ज़रूरत बताने के लिए उमेश फ्रेश मार्ट से संपर्क करें।">Whether you need a small retail quantity or regular bulk supply, get in touch with Umesh Fresh Mart to discuss your requirement.</p><div class="checklist"><div class="check"><b>✓</b> Wholesale / होलसेल</div><div class="check"><b>✓</b> Retail / रिटेल</div><div class="check"><b>✓</b> Hotels & Restaurants</div><div class="check"><b>✓</b> Catering & Bulk Supply</div><div class="check"><b>✓</b> Supermarkets</div><div class="check"><b>✓</b> Grocery Stores</div></div><a class="btn" href="#contact" data-en="Discuss Your Requirement" data-hi="अपनी ज़रूरत बताएं">Discuss Your Requirement</a></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="kicker" style="color:#cce8a9" data-en="Get in touch" data-hi="संपर्क करें">Get in touch</div><h2 data-en="Tell us what you need" data-hi="हमें अपनी ज़रूरत बताएं">Tell us what you need</h2><p data-en="For today's rates, bulk requirements or product availability, contact us directly." data-hi="आज के रेट, बल्क ऑर्डर या सामान की उपलब्धता के लिए सीधे संपर्क करें।">For today's rates, bulk requirements or product availability, contact us directly.</p></div>
+<div class="contactgrid"><div class="contactbox"><h3>Umesh Fresh Mart</h3><div class="contactline"><small data-en="Owner" data-hi="मालिक">Owner</small><strong>Umesh Yadav / उमेश यादव</strong></div><div class="contactline"><small data-en="Address" data-hi="पता">Address</small><strong>Ghazipur Sabzi Mandi, New Delhi, India</strong></div><div class="contactline"><small>WhatsApp / Phone</small><strong>+91 80846 38525</strong></div><div class="contactline"><small data-en="Supply Area" data-hi="सप्लाई क्षेत्र">Supply Area</small><strong>Delhi NCR</strong></div><a class="btn orange" style="margin-top:18px" href="https://wa.me/918084638525?text=Hello%20Umesh%20Yadav%2C%20I%20want%20to%20enquire%20about%20your%20products." target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div>
+<div class="formbox"><h3 data-en="Send an enquiry" data-hi="पूछताछ भेजें">Send an enquiry</h3><form id="enquiryForm"><div class="formgrid">
+<div class="field"><label for="name" data-en="Your name *" data-hi="आपका नाम *">Your name *</label><input id="name" required placeholder="Name / नाम"></div>
+<div class="field"><label for="phone" data-en="Mobile number *" data-hi="मोबाइल नंबर *">Mobile number *</label><input id="phone" required inputmode="tel" placeholder="Mobile number"></div>
+<div class="field"><label for="business" data-en="Business type" data-hi="बिज़नेस का प्रकार">Business type</label><select id="business"><option>Wholesale / होलसेल</option><option>Retail / रिटेल</option><option>Hotel / Restaurant</option><option>Catering / Bulk Supply</option><option>Supermarket / Grocery Store</option><option>Other / अन्य</option></select></div>
+<div class="field"><label for="location" data-en="Delivery location" data-hi="डिलीवरी लोकेशन">Delivery location</label><input id="location" placeholder="Area / शहर"></div>
+<div class="field full"><label for="requirement" data-en="Your requirement *" data-hi="आपकी ज़रूरत *">Your requirement *</label><textarea id="requirement" required placeholder="Products, quantity and preferred date / सामान, मात्रा और तारीख"></textarea></div>
+</div><button class="btn" type="submit" data-en="Send Enquiry on WhatsApp" data-hi="WhatsApp पर पूछताछ भेजें">Send Enquiry on WhatsApp</button><p style="font-size:12px;color:#6c786f;margin-bottom:0" data-en="This form opens WhatsApp with your enquiry filled in. No payment is collected on this website." data-hi="यह फॉर्म आपकी जानकारी के साथ WhatsApp खोलेगा। इस वेबसाइट पर कोई पेमेंट नहीं लिया जाता।">This form opens WhatsApp with your enquiry filled in. No payment is collected on this website.</p></form></div></div></div></section>
+</main>
+<footer><div class="wrap footerrow"><span>© <span id="year"></span> Umesh Fresh Mart. All rights reserved.</span><span>Fresh Vegetables • Exotic Vegetables • Fruits | Delhi NCR</span></div></footer>
+<a class="floatwa" href="https://wa.me/918084638525?text=Hello%20Umesh%20Fresh%20Mart" target="_blank" rel="noopener">☘ WhatsApp</a>
+<script>
+let currentLang='en';
+document.getElementById('langBtn').addEventListener('click',()=>{
+ currentLang=currentLang==='en'?'hi':'en';
+ document.documentElement.lang=currentLang;
+ document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[currentLang]});
+ document.getElementById('langBtn').textContent=currentLang==='en'?'हिंदी':'English';
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiryForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ const business=document.getElementById('business').value;
+ const location=document.getElementById('location').value.trim();
+ const requirement=document.getElementById('requirement').value.trim();
+ const msg=`Hello Umesh Fresh Mart,%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0ABusiness type: ${encodeURIComponent(business)}%0ALocation: ${encodeURIComponent(location)}%0ARequirement: ${encodeURIComponent(requirement)}`;
+ window.open('https://wa.me/918084638525?text='+msg,'_blank','noopener');
+});
+
+const productSearch=document.getElementById('productSearch');
+const productCategory=document.getElementById('productCategory');
+function filterCatalog(){
+ const q=(productSearch.value||'').toLowerCase();
+ const cat=productCategory.value;
+ document.querySelectorAll('.catalog-item').forEach(item=>{
+  const matchText=item.dataset.name.toLowerCase().includes(q);
+  const matchCat=cat==='all'||item.dataset.category===cat;
+  item.style.display=matchText&&matchCat?'flex':'none';
+ });
+}
+productSearch.addEventListener('input',filterCatalog);
+productCategory.addEventListener('change',filterCatalog);
+function updateSelectedCount(){
+ const count=[...document.querySelectorAll('.catalog-item input')].filter(i=>Number(i.value)>0).length;
+ document.getElementById('selectedCount').textContent=currentLang==='hi'?`${count} प्रोडक्ट चुने गए`:`${count} products selected`;
+}
+document.querySelectorAll('.catalog-item input').forEach(i=>i.addEventListener('input',updateSelectedCount));
+document.getElementById('sendProductOrder').addEventListener('click',()=>{
+ const selected=[...document.querySelectorAll('.catalog-item input')].filter(i=>Number(i.value)>0);
+ if(!selected.length){alert(currentLang==='hi'?'कृपया पहले सामान और मात्रा चुनें।':'Please select at least one product and quantity first.');return;}
+ const lines=selected.map(i=>`• ${i.dataset.product}: ${i.value} ${i.dataset.unit}`).join('%0A');
+ const intro=currentLang==='hi'?'नमस्ते उमेश फ्रेश मार्ट,%0Aमुझे नीचे दिया गया सामान चाहिए:%0A':'Hello Umesh Fresh Mart,%0AI would like to enquire about:%0A';
+ const tail=currentLang==='hi'?'%0Aकृपया आज के रेट और उपलब्धता बताएं।%0Aडिलीवरी लोकेशन: ':'%0APlease share today\\'s rates and availability.%0ADelivery location: ';
+ window.open('https://wa.me/918084638525?text='+intro+lines+tail,'_blank','noopener');
+});
+
+</script>
+</body></html>
